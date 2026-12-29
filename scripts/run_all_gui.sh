@@ -2,8 +2,9 @@
 
 #for VERSION in kde cinnamon mate; do
 for VERSION in kde; do
-    for NUMBER in 1 2; do
-        export NAME=vm-gui-$VERSION-$NUMBER-v2
+    # for NUMBER in 1 2; do
+    for NUMBER in 1; do
+        export NAME=home-vm-gui-$VERSION-$NUMBER-v2
         echo "=== Processing $NAME ==="
         
         # Clean up any existing instance
